@@ -145,7 +145,28 @@
   </div>
 </section>
 
-<!-- TRAILER SLOT: put the YouTube video id in site/site.json "trailer_youtube_id" and rebuild -->
+<section class="wrap" aria-labelledby="trailer">
+  <h2 id="trailer">Trailer</h2>
+  <div class="screen trailer" data-yt="GHg_eP8RNmo">
+    <a class="trailer-play" href="https://www.youtube.com/watch?v=GHg_eP8RNmo">
+      <img src="../img/og_training_arc.jpg" alt="" width="1200" height="630" loading="lazy">
+      <span>Play the trailer</span>
+    </a>
+  </div>
+  <script>
+  document.querySelectorAll('.trailer[data-yt]').forEach(function (box) {
+    box.querySelector('a').addEventListener('click', function (e) {
+      e.preventDefault();
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.yt + '?autoplay=1&rel=0';
+      f.title = 'Training Arc trailer';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      box.replaceChildren(f);
+    });
+  });
+  </script>
+</section>
 
 <section class="wrap" aria-labelledby="play">
   <h2 id="play">Demo coming soon</h2>
