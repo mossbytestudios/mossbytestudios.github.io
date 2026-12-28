@@ -213,7 +213,11 @@ a.screen:hover { box-shadow: 0 0 0 6px #151C17, 0 0 0 7px var(--moss), 0 18px 40
 .notes-body li::marker { color: var(--moss); }
 .notes-body li ul { margin: .4em 0 0; }
 .notes-body strong { color: #F3F6F0; }
+.notes-body a { overflow-wrap: anywhere; }
 .notes-body > p:first-child { font-size: 1.15rem; }
+
+.notes-shot { margin: 28px 7px 32px; }
+.notes-shot figcaption { margin-top: 14px; color: var(--muted); font-size: .95rem; }
 
 .notes-list { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; }
 .notes-list a {
